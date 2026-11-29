@@ -12,8 +12,7 @@ from fastapi import FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from backend.trafficx_chat import router as trafficx_chat_router
-
+from trafficx_chat import router as trafficx_chat_router
 
 class Role(str, Enum):
     ADMIN = "System Administrator"
